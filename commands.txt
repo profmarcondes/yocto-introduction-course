@@ -1,0 +1,13 @@
+# Host-side reproduction (run from the hello-shared/ directory)
+export CROSS_COMPILE=aarch64-linux-gnu-
+make clean
+make
+file hello libmessage.so
+aarch64-linux-gnu-readelf -d hello
+aarch64-linux-gnu-readelf -d libmessage.so
+aarch64-linux-gnu-readelf --dyn-syms -W hello
+aarch64-linux-gnu-readelf --dyn-syms -W libmessage.so
+
+# ---- OPTIONAL, target only (not run by the verifier) ----
+# scp hello libmessage.so pi@<target-ip>:~/demo/
+# ssh pi@<target-ip> 'cd ~/demo && ./hello'
