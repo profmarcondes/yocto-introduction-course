@@ -1,0 +1,26 @@
+
+#Update branchs from forked repo.
+
+# Add upstream (one-time setup)
+git remote add upstream https://github.com/original-owner/repo.git
+
+# Fetch and create a local branch tracking upstream's "feature-x"
+git fetch upstream feature-x
+git checkout -b feature-x upstream/feature-x
+
+# Push to your fork
+git push -u origin feature-x  
+
+======
+
+Homework flows
+
+git clone repo
+cd repo
+git swich -c assigment-02 origin/l2-homework
+# make yout hw on 02-uboot (separate folder)
+git add 02-uboot
+git commit -m "Add U-Boot assigment deliverables"
+git tag -a hw02-uboot -m "Assigment 02 - U-Boot"
+git push -u origin assignment-02
+git push origin hw02-boot 
