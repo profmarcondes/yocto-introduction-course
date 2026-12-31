@@ -4,6 +4,8 @@
 # Add upstream (one-time setup)
 git remote add upstream https://github.com/original-owner/repo.git
 
+git remote add upstream https://github.com/iomico/yocto-introduction-course.git
+
 # Fetch and create a local branch tracking upstream's "feature-x"
 git fetch upstream feature-x
 git checkout -b feature-x upstream/feature-x
