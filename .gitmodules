@@ -1,0 +1,6 @@
+[submodule "02-uboot/u-boot"]
+	path = 02-uboot/u-boot
+	url = https://github.com/u-boot/u-boot.git
+[submodule "02-uboot/rpi_firmware"]
+	path = 02-uboot/rpi_firmware
+	url = https://github.com/raspberrypi/firmware.git
